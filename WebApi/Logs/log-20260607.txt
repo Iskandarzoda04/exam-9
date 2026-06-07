@@ -1,0 +1,111 @@
+2026-06-07 15:56:09.903 +05:00 [INF] Now listening on: http://localhost:5035
+2026-06-07 15:56:09.935 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-07 15:56:09.937 +05:00 [INF] Hosting environment: Development
+2026-06-07 15:56:09.938 +05:00 [INF] Content root path: C:\Users\user\Desktop\exam 9\webApi
+2026-06-07 15:56:36.055 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger - null null
+2026-06-07 15:56:36.320 +05:00 [INF] HTTP GET /swagger responded 301 in 60.9318 ms
+2026-06-07 15:56:36.659 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger - 301 0 null 612.5834ms
+2026-06-07 15:56:36.833 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/index.html - null null
+2026-06-07 15:56:37.949 +05:00 [INF] HTTP GET /swagger/index.html responded 200 in 218.0660 ms
+2026-06-07 15:56:38.053 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui.css - null null
+2026-06-07 15:56:38.091 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/index.css - null null
+2026-06-07 15:56:38.115 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-standalone-preset.js - null null
+2026-06-07 15:56:38.124 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-bundle.js - null null
+2026-06-07 15:56:38.138 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/index.js - null null
+2026-06-07 15:56:38.179 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/index.html - 200 null text/html;charset=utf-8 1348.9758ms
+2026-06-07 15:56:38.433 +05:00 [INF] HTTP GET /swagger/swagger-ui.css responded 200 in 133.2043 ms
+2026-06-07 15:56:38.437 +05:00 [INF] HTTP GET /swagger/index.css responded 200 in 3.0804 ms
+2026-06-07 15:56:38.911 +05:00 [INF] HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 202.0243 ms
+2026-06-07 15:56:39.036 +05:00 [INF] HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 62.8266 ms
+2026-06-07 15:56:39.121 +05:00 [INF] HTTP GET /swagger/index.js responded 200 in 7.0119 ms
+2026-06-07 15:56:39.214 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui.css - 200 26499 text/css 1160.7054ms
+2026-06-07 15:56:39.224 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/index.css - 200 152 text/css 1132.7313ms
+2026-06-07 15:56:39.256 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 1140.6935ms
+2026-06-07 15:56:39.275 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 1151.3433ms
+2026-06-07 15:56:39.292 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/index.js - 200 null application/javascript;charset=utf-8 1154.2466ms
+2026-06-07 15:56:39.431 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/favicon-32x32.png - null null
+2026-06-07 15:56:39.489 +05:00 [INF] Request starting HTTP/1.1 GET http://localhost:5035/swagger/v1/swagger.json - null null
+2026-06-07 15:56:39.524 +05:00 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 12.1436 ms
+2026-06-07 15:56:39.613 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/favicon-32x32.png - 200 628 image/png 181.3275ms
+2026-06-07 15:56:40.128 +05:00 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 561.6141 ms
+2026-06-07 15:56:40.140 +05:00 [INF] Request finished HTTP/1.1 GET http://localhost:5035/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 651.1337ms
+2026-06-07 15:56:55.454 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5035/api/books - application/json 117
+2026-06-07 15:56:55.919 +05:00 [WRN] Failed to determine the https port for redirect.
+2026-06-07 15:56:56.226 +05:00 [INF] Executing endpoint 'API.Controllers.BookController.Create (WebApi)'
+2026-06-07 15:56:56.399 +05:00 [INF] Route matched with {action = "Create", controller = "Book"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Application.Result.Result`1[Aplication.DTOs.Book.BookDto]]] Create(Aplication.DTOs.Book.CreateBookDto) on controller API.Controllers.BookController (WebApi).
+2026-06-07 15:56:56.422 +05:00 [INF] Executed action API.Controllers.BookController.Create (WebApi) in 5.5776ms
+2026-06-07 15:56:56.426 +05:00 [INF] Executed endpoint 'API.Controllers.BookController.Create (WebApi)'
+2026-06-07 15:56:56.430 +05:00 [ERR] HTTP POST /api/books responded 500 in 542.8960 ms
+System.InvalidOperationException: Unable to resolve service for type 'Aplication.Interfaces.IBookService' while attempting to activate 'API.Controllers.BookController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-06-07 15:56:56.511 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'Aplication.Interfaces.IBookService' while attempting to activate 'API.Controllers.BookController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method9(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-07 15:56:56.548 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5035/api/books - 500 null text/plain; charset=utf-8 1094.1837ms
+2026-06-07 15:57:17.910 +05:00 [INF] Request starting HTTP/1.1 POST http://localhost:5035/api/categories - application/json 44
+2026-06-07 15:57:17.914 +05:00 [INF] Executing endpoint 'API.Controllers.CategoryController.Create (WebApi)'
+2026-06-07 15:57:17.959 +05:00 [INF] Route matched with {action = "Create", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Application.Result.Result`1[Aplication.DTOs.Category.CategoryDto]]] Create(Aplication.DTOs.Category.CreateCategoryDto) on controller API.Controllers.CategoryController (WebApi).
+2026-06-07 15:57:17.971 +05:00 [INF] Executed action API.Controllers.CategoryController.Create (WebApi) in 0.8597ms
+2026-06-07 15:57:17.979 +05:00 [INF] Executed endpoint 'API.Controllers.CategoryController.Create (WebApi)'
+2026-06-07 15:57:17.991 +05:00 [ERR] HTTP POST /api/categories responded 500 in 77.3766 ms
+System.InvalidOperationException: Unable to resolve service for type 'Aplication.Interfaces.ICategoryService' while attempting to activate 'API.Controllers.CategoryController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method17(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-06-07 15:57:18.029 +05:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'Aplication.Interfaces.ICategoryService' while attempting to activate 'API.Controllers.CategoryController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method17(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-07 15:57:18.054 +05:00 [INF] Request finished HTTP/1.1 POST http://localhost:5035/api/categories - 500 null text/plain; charset=utf-8 144.2627ms
+2026-06-07 16:07:00.136 +05:00 [INF] Application is shutting down...
